@@ -11,6 +11,7 @@ import { hairSalonSchema, pageHead } from "@/lib/seo";
 import hero from "@/assets/hero.jpg.asset.json";
 import team from "@/assets/team.jpg.asset.json";
 import products from "@/assets/product-linea1.webp.asset.json";
+import barberAppLogo from "@/assets/barberapp-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => pageHead({ path: "/", title: "Parrucchiere e Barbiere a Putignano | Hairshow Parrucchieri", description: "Hairshow Parrucchieri in Via Noci 113, Putignano: taglio, colore, acconciature e barbershop. Scopri il salone e prenota su WhatsApp.", image: hero.url, schemas: [hairSalonSchema(hero.url)] }),
@@ -39,6 +40,14 @@ function Index() {
           <div className="hero-footer"><span>PASSIONE, CREATIVITÀ, CURA.</span><Link to="/servizi">I NOSTRI SERVIZI <ArrowUpRight size={14} /></Link></div>
         </div>
       </section>
+      <div className="service-marquee" aria-label="I nostri servizi">
+        <div className="service-marquee-track">
+          {["Taglio & Styling", "Colore & Balayage", "Trattamenti", "Acconciature", "Barbershop"].map((service) => <span className="service-marquee-item" key={service}>{service}<span aria-hidden="true">✦</span></span>)}
+        </div>
+        <div className="service-marquee-track" aria-hidden="true">
+          {["Taglio & Styling", "Colore & Balayage", "Trattamenti", "Acconciature", "Barbershop"].map((service) => <span className="service-marquee-item" key={service}>{service}<span>✦</span></span>)}
+        </div>
+      </div>
       <section id="salone" className="home-team about-band">
         <div className="container-shell home-team-layout">
           <img src={team.url} alt="Il team Hairshow insieme in salone" loading="lazy" />
@@ -57,7 +66,7 @@ function Index() {
         <div className="container-shell">
           <div className="section-heading"><div><span className="eyebrow">Barbershop · Putignano</span><h2 id="home-barber-title">Precisione, carattere.<br />Il tuo stile.</h2></div><p>Tagli uomo, sfumature e rasature artistiche. Un angolo dedicato a lui, con cura per ogni dettaglio.</p></div>
           <WorkGallery items={barbershop} />
-          <div className="home-barber-booking"><div><h3>Il tuo prossimo appuntamento.</h3><p>Con BarberApp puoi prenotare il tuo taglio — solo per uomini, per adesso. Per informazioni, scrivici su WhatsApp.</p></div><div className="hero-actions"><Button asChild variant="inverse"><a href={whatsappUrl("Ciao Hairshow! Vorrei informazioni sul barbershop.")} target="_blank" rel="noopener noreferrer"><MessageCircle /> WhatsApp</a></Button><Button asChild variant="glass"><a href="https://www.softwareline.cloud/qr/BarberApp.php" target="_blank" rel="noopener noreferrer">Tutorial: prenota dall'app <ArrowUpRight /></a></Button></div></div>
+          <div className="home-barber-booking"><div><h3>Il tuo prossimo appuntamento.</h3><p>Con BarberApp puoi prenotare il tuo taglio — solo per uomini, per adesso.</p></div><a className="barberapp-link" href="https://www.softwareline.cloud/qr/BarberApp.php" target="_blank" rel="noopener noreferrer" aria-label="Apri BarberApp per prenotare"><img src={barberAppLogo.url} alt="BarberApp Pro" width="220" height="45" loading="lazy" /></a></div>
         </div>
       </section>
       <section className="section about-band"><div className="container-shell about-layout"><img className="about-photo" src={products.url} alt="La linea Hair Show Professional disponibile in salone" loading="lazy" /><div className="about-copy"><span className="eyebrow">La cura continua</span><h2>Lo stile, anche a casa.</h2><p>Scopri la linea Hair Show Professional e chiedici un consiglio per lo styling dei tuoi capelli. I prodotti si ritirano direttamente in salone.</p><Button asChild variant="editorial"><Link to="/prodotti">Scopri i prodotti <ArrowUpRight /></Link></Button></div></div></section>
