@@ -1,4 +1,5 @@
 # Hairshow
+- [x] Add the supplied salon email and exact opening hours to contact areas and local search data.
 - [x] Replace the BarberApp tutorial with its official linked logo and restore the scrolling services strip on the home.
 - [x] Enlarge the team photo, self-host Manrope, verify current SEO and consent behavior, and correct crawl metadata without inventing legal details.
 - [x] Remove the standalone Barbershop route entirely and add original silent videos on the home alongside the existing barber section.

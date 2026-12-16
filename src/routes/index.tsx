@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { WorkGallery } from "@/components/work-gallery";
 import { SalonVideo } from "@/components/salon-video";
+import { OpeningHours } from "@/components/opening-hours";
 import { looks, barbershop, films } from "@/lib/gallery";
 import { salon, whatsappUrl } from "@/lib/salon";
 import { hairSalonSchema, pageHead } from "@/lib/seo";
@@ -70,7 +71,7 @@ function Index() {
         </div>
       </section>
       <section className="section about-band"><div className="container-shell about-layout"><img className="about-photo" src={products.url} alt="La linea Hair Show Professional disponibile in salone" loading="lazy" /><div className="about-copy"><span className="eyebrow">La cura continua</span><h2>Lo stile, anche a casa.</h2><p>Scopri la linea Hair Show Professional e chiedici un consiglio per lo styling dei tuoi capelli. I prodotti si ritirano direttamente in salone.</p><Button asChild variant="editorial"><Link to="/prodotti">Scopri i prodotti <ArrowUpRight /></Link></Button></div></div></section>
-      <section className="home-contact contact-band"><div className="container-shell contact-layout"><div><span className="eyebrow">Ti aspettiamo</span><h2>Ci vediamo in salone.</h2><p>{salon.address}<br />{salon.opening}</p></div><Button asChild variant="inverse"><Link to="/contatti">Contatti e mappa <ArrowUpRight /></Link></Button></div></section>
+      <section className="home-contact contact-band"><div className="container-shell contact-layout"><div><span className="eyebrow">Ti aspettiamo</span><h2>Ci vediamo in salone.</h2><p>{salon.address}<br /><a href={`mailto:${salon.email}`}>{salon.email}</a></p><OpeningHours /></div><Button asChild variant="inverse"><Link to="/contatti">Contatti e mappa <ArrowUpRight /></Link></Button></div></section>
     </main>
     <SiteFooter />
   </>;

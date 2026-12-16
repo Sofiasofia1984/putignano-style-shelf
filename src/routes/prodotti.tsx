@@ -9,6 +9,7 @@ import { ProductDialog } from "@/components/product-dialog";
 import { products } from "@/lib/products";
 import { salon, whatsappUrl, productWhatsappUrl } from "@/lib/salon";
 import { SiteHeader } from "@/components/site-header";
+import { OpeningHours } from "@/components/opening-hours";
 import lineup from "@/assets/product-linea1.webp.asset.json";
 import team from "@/assets/team.jpg.asset.json";
 
@@ -43,7 +44,7 @@ function Products() {
         <p>Pomate, wax e polveri per il tuo stile. Anche a casa.</p>
         <div className="pickup-label"><ShoppingBag size={15} /> Solo ritiro in salone · Putignano</div></div>
       </section>
-      <section id="personale" className="section about-band"><div className="container-shell about-layout"><img src={team.url} alt="Il team Hairshow insieme in salone" className="about-photo" loading="lazy" /><div className="about-copy"><span className="eyebrow">Piacere, Hairshow</span><h2>Le mani, la passione.<br />Il tuo prossimo look.</h2><p>Ci piace ascoltarti, conoscere il tuo stile e dare forma a ciò che ti fa stare bene. Dal taglio al colore, ogni dettaglio è un modo per esprimere chi sei.</p><p>Ti aspettiamo da Hairshow per scegliere insieme la cura più adatta a te.</p><p className="signature">IL TEAM HAIRSHOW — PUTIGNANO</p><p>{salon.address}<br />{salon.opening}</p><Button asChild variant="link" className="p-0 mt-4"><a href={salon.mapsUrl} target="_blank" rel="noopener noreferrer"><MapPin /> Trova il salone <ArrowUpRight /></a></Button></div></div></section>
+      <section id="personale" className="section about-band"><div className="container-shell about-layout"><img src={team.url} alt="Il team Hairshow insieme in salone" className="about-photo" loading="lazy" /><div className="about-copy"><span className="eyebrow">Piacere, Hairshow</span><h2>Le mani, la passione.<br />Il tuo prossimo look.</h2><p>Ci piace ascoltarti, conoscere il tuo stile e dare forma a ciò che ti fa stare bene. Dal taglio al colore, ogni dettaglio è un modo per esprimere chi sei.</p><p>Ti aspettiamo da Hairshow per scegliere insieme la cura più adatta a te.</p><p className="signature">IL TEAM HAIRSHOW — PUTIGNANO</p><p>{salon.address}<br /><a href={`mailto:${salon.email}`}>{salon.email}</a></p><OpeningHours /><Button asChild variant="link" className="p-0 mt-4"><a href={salon.mapsUrl} target="_blank" rel="noopener noreferrer"><MapPin /> Trova il salone <ArrowUpRight /></a></Button></div></div></section>
       <section className="products-catalog container-shell" aria-label="Catalogo prodotti">
         <div className="section-heading"><h2>I nostri prodotti</h2><span className="eyebrow">Nessuna spedizione</span></div>
         <div className="product-grid">{products.map(product => <article className="product-item" key={product.id}>

@@ -1,10 +1,12 @@
-import { salon, siteUrl } from "./salon";
+import { hours, salon, siteUrl } from "./salon";
 
 export const hairSalonSchema = (image: string) => ({
   "@context": "https://schema.org",
   "@type": "HairSalon",
   name: "Hairshow Parrucchieri",
   telephone: "+39 329 635 6935",
+  email: salon.email,
+  openingHoursSpecification: hours.map(hours => ({ "@type": "OpeningHoursSpecification", ...hours })),
   address: { "@type": "PostalAddress", streetAddress: "Via Noci 113", postalCode: "70017", addressLocality: "Putignano", addressRegion: "BA", addressCountry: "IT" },
   url: `${siteUrl}/`,
   ...(image.startsWith("https://") ? { image } : {}),
