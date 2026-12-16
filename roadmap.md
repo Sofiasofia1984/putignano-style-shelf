@@ -1,4 +1,5 @@
 # Hairshow
+- [x] Make official social profiles prominent on the home and confirm every visible phone number opens the dialer directly.
 - [x] Add the supplied salon email and exact opening hours to contact areas and local search data.
 - [x] Replace the BarberApp tutorial with its official linked logo and restore the scrolling services strip on the home.
 - [x] Enlarge the team photo, self-host Manrope, verify current SEO and consent behavior, and correct crawl metadata without inventing legal details.
@@ -18,7 +19,7 @@
 - [x] Review SEO readiness and explain domain purchase and publishing.
 - [ ] Connect the existing Google Business Profile — awaiting Google account authorization and published website URL.
 - [x] Explain which legal details the website builder must obtain from the salon owner and who approves the privacy information.
-- [ ] Apply uploaded brief: showcase-only products, shared navigation, phone dialog and mobile contacts.
+- [ ] Apply uploaded brief: showcase-only products and shared navigation; direct phone links supersede the former phone dialog.
 - [ ] Update technical SEO, local font, cookie/privacy drafts and authentic review/FAQ section.
 - [ ] Replace product photos and supplied icons — awaiting actual image files.
 - [ ] Complete legal identity and approve policies — awaiting salon owner’s details and review.

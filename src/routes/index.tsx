@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { WorkGallery } from "@/components/work-gallery";
 import { SalonVideo } from "@/components/salon-video";
 import { OpeningHours } from "@/components/opening-hours";
+import { SocialLinks } from "@/components/social-links";
 import { looks, barbershop, films } from "@/lib/gallery";
 import { salon, whatsappUrl } from "@/lib/salon";
 import { hairSalonSchema, pageHead } from "@/lib/seo";
@@ -37,6 +38,7 @@ function Index() {
               <Button asChild variant="inverse"><a href={`tel:${salon.phone}`} aria-label={`Chiama il salone al ${salon.phoneLabel}`}><Phone size={16} />{salon.phoneLabel}</a></Button>
               <Button asChild variant="glass"><a href={whatsappUrl("Ciao Hairshow! Vorrei prenotare un appuntamento.")} target="_blank" rel="noopener noreferrer"><MessageCircle /> WhatsApp</a></Button>
             </div>
+            <SocialLinks />
           </div>
           <div className="hero-footer"><span>PASSIONE, CREATIVITÀ, CURA.</span><Link to="/servizi">I NOSTRI SERVIZI <ArrowUpRight size={14} /></Link></div>
         </div>

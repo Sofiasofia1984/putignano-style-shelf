@@ -109,8 +109,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .film-tile::after { content: ""; position: absolute; inset: 0; background: var(--image-shade); pointer-events: none; }
 .film-toggle { position: absolute; top: 12px; right: 12px; z-index: 1; background: var(--overlay); }
 .film-caption { position: absolute; bottom: 25px; left: 25px; z-index: 1; font-size: 12px; }
-.social-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
-.social-links a { color: inherit; font-size: 11px; padding-inline: 0; }
+.social-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.social-links .social-link { height: 48px; padding-inline: 18px; border: 1px solid currentColor; border-radius: 0; color: inherit; font-size: 12px; text-decoration: none; }
+.social-links .social-link svg { width: 20px; height: 20px; }
+.social-links .social-link:hover { background: var(--background); color: var(--foreground); }
+.social-links-compact { gap: 4px 14px; }
+.social-links-compact .social-link { height: 32px; padding-inline: 0; border: 0; font-size: 11px; }
+.social-links-compact .social-link svg { width: 16px; height: 16px; }
+.social-links-compact .social-link:hover { background: transparent; color: var(--foreground); text-decoration: underline; }
+.hero .social-links { margin-top: 24px; }
 .contact-band .social-links { margin-top: 22px; }
 .contact-band { background: var(--foreground); color: var(--background); }
 .contact-layout { display: flex; justify-content: space-between; align-items: center; gap: 30px; }

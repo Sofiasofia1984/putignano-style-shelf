@@ -11,7 +11,7 @@ export function SiteFooter() {
         © {new Date().getFullYear()} Hairshow Parrucchieri · <a href={salon.mapsUrl} target="_blank" rel="noopener noreferrer">{salon.address}</a> · <a href={`tel:${salon.phone}`}>{salon.phoneLabel}</a> · <a href={`mailto:${salon.email}`}>{salon.email}</a>
         <br /><Link to="/privacy">Privacy e cookie</Link> · <Link to="/condizioni">Condizioni di vendita</Link> · <button type="button" className="footer-link-button" onClick={resetConsent}>Preferenze cookie</button>
       </span>
-      <SocialLinks />
+      <SocialLinks compact />
     </footer>
   );
 }
