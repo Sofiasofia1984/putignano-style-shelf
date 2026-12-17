@@ -1,4 +1,6 @@
 # Hairshow
+- [ ] Refine the editorial identity, compact mobile spacing, original branding and share previews; check accessibility, links and loading.
+- [ ] Hide the platform badge officially — blocked by the current plan or editor role.
 - [x] Make official social profiles prominent on the home and confirm every visible phone number opens the dialer directly.
 - [x] Add the supplied salon email and exact opening hours to contact areas and local search data.
 - [x] Replace the BarberApp tutorial with its official linked logo and restore the scrolling services strip on the home.

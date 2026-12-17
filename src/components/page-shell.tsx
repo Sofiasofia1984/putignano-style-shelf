@@ -9,7 +9,7 @@ import { salon, whatsappUrl } from "@/lib/salon";
 export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string; title: ReactNode; intro: ReactNode; children: ReactNode }) {
   return <>
     <SiteHeader />
-    <main>
+    <main id="main-content">
       <section className="section container-shell">
         <div className="section-heading"><div><span className="eyebrow">{eyebrow}</span><h1 className="page-title">{title}</h1></div><p>{intro}</p></div>
       </section>
