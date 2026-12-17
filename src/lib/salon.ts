@@ -11,6 +11,7 @@ export const openingHours = [
 ];
 export const PLACE_ID = "";
 export const legal = { name: "[DA INSERIRE]", vat: "[DA INSERIRE]", taxCode: "[DA INSERIRE]", address: "[DA INSERIRE]", email: "[DA INSERIRE]", pec: "[DA INSERIRE]", hosting: "Lovable — fornitore contrattuale [DA INSERIRE]", retention: "[DA INSERIRE: tempi approvati dal titolare]" };
+export const company = { name: "Hair Show di Campanella Marco", form: "Ditta individuale", vat: "06037490726" };
 export const salon = {
   phone: "+393296356935",
   phoneLabel: "329 63 56 935",

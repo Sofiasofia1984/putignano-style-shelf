@@ -1,7 +1,7 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
-@import "@fontsource-variable/manrope/latin.css";
-@import "@fontsource-variable/cormorant-garamond/latin.css";
+@import "@fontsource-variable/manrope/wght.css";
+@import "@fontsource-variable/cormorant-garamond/wght.css";
 @source "../src";
 @custom-variant dark (&:is(.dark *));
 
@@ -145,13 +145,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .product-item h3 { margin: 8px 0; font-size: 18px; font-weight: 500; }
 .product-item > p { font-size: 12px; color: var(--muted-foreground); line-height: 1.8; margin: 0 0 18px; min-height: 65px; }
 .product-price { display: block; margin-block: auto 20px; font-size: 12px; color: var(--muted-foreground); }
-.quantity-control { display: flex; align-items: center; gap: 14px; height: 44px; }
-.quantity-control output { min-width: 24px; text-align: center; font-size: 13px; }
 .product-actions { display: flex; align-items: center; gap: 10px; }
-.reservation-summary { margin-top: 44px; padding-block: 28px; border-block: 1px solid var(--border); }
-.reservation-summary ul { padding: 0; list-style: none; max-width: 600px; }
-.reservation-summary li { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; }
-.reservation-summary p { font-size: 12px; line-height: 1.8; color: var(--muted-foreground); margin-bottom: 20px; }
 .product-lineup { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .product-dialog { position: fixed; margin: auto; padding: 24px; border: 1px solid var(--border); border-radius: 4px; background: var(--background); color: var(--foreground); max-width: 780px; width: calc(100% - 32px); grid-template-columns: 1fr 1fr; align-items: center; gap: 28px; max-height: 90dvh; overflow-y: auto; }
 .product-dialog[open] { display: grid; }
@@ -442,4 +436,16 @@ h1, h2, .footer-brand { font-family: var(--font-display); font-weight: 500; lett
  .salon-map { margin-top: 24px; }
  .media-overlay img { max-width: calc(100vw - 32px); max-height: 70dvh; }
  .media-prev, .media-next { top: auto; bottom: 18px; }
+}
+
+/* Contatti rapidi sul telefono */
+.mobile-contact-bar { display: none; }
+.phone-dialog { margin: auto; width: min(360px, calc(100% - 32px)); padding: 32px 24px; border: 1px solid var(--foreground); background: var(--background); color: var(--foreground); text-align: center; }
+.phone-dialog::backdrop { background: var(--overlay); }
+.phone-dialog .phone-number { font-size: 26px; margin-block: 16px 8px; }
+.phone-dialog .salon-map-actions { margin-top: 24px; }
+@media (max-width: 640px) {
+ body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+ .mobile-contact-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; position: fixed; z-index: 40; inset-inline: 0; bottom: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--foreground); }
+ .mobile-contact-bar > * { border: 1px solid var(--background); }
 }

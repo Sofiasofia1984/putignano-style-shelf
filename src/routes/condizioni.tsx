@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteFooter } from "@/components/site-footer";
-import { salon } from "@/lib/salon";
+import { company, salon } from "@/lib/salon";
 
 const url = "https://putignano-style-shelf.lovable.app/condizioni";
 
@@ -24,7 +24,7 @@ function TermsPage() {
         <Link to="/" className="footer-brand">Hairshow.</Link>
         <h1>Condizioni di vendita</h1>
         <h2>Venditore</h2>
-        <p>Hairshow Parrucchieri, {salon.address}. Telefono {salon.phoneLabel}.</p>
+        <p>{company.name}, P. IVA {company.vat}, {salon.address}. Telefono {salon.phoneLabel}, email {salon.email}.</p>
         <h2>Prenotazione</h2>
         <p>Dalla pagina Prodotti puoi inviare una richiesta su WhatsApp. La richiesta non è un ordine: diventa valida solo quando il salone conferma prezzo e disponibilità.</p>
         <h2>Ritiro e pagamento</h2>

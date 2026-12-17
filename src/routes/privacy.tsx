@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteFooter } from "@/components/site-footer";
-import { salon } from "@/lib/salon";
+import { company, salon } from "@/lib/salon";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({ meta: [
@@ -22,7 +22,7 @@ function PrivacyPage() {
         <Link to="/" className="footer-brand">Hairshow.</Link>
         <h1>Privacy e cookie</h1>
         <h2>Titolare</h2>
-        <p>Il sito presenta Hairshow Parrucchieri, {salon.address}. Telefono {salon.phoneLabel}. La ragione sociale del titolare e il contatto privacy devono essere confermati dal salone prima della pubblicazione.</p>
+        <p>{company.name}, {company.form.toLowerCase()}, P. IVA {company.vat}, {salon.address}. Telefono {salon.phoneLabel}, email {salon.email}.</p>
         <h2>Dati raccolti</h2>
         <p>Il sito non ha moduli, account né pagamenti online. Quando ci scrivi su WhatsApp o ci chiami, i dati che condividi sono usati solo per rispondere e gestire appuntamenti o il ritiro dei prodotti in salone.</p>
         <h2>Cookie tecnici</h2>
