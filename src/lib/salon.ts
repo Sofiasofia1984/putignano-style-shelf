@@ -10,7 +10,7 @@ export const openingHours = [
   { days: "Domenica e lunedì", times: "Chiuso" },
 ];
 export const PLACE_ID = "";
-export const legal = { name: "[DA INSERIRE]", vat: "[DA INSERIRE]", taxCode: "[DA INSERIRE]", address: "[DA INSERIRE]", email: "[DA INSERIRE]", pec: "[DA INSERIRE]", hosting: "Lovable — fornitore contrattuale [DA INSERIRE]", retention: "[DA INSERIRE: tempi approvati dal titolare]" };
+export const legal = { name: "Hair Show di Marco Campanela", vat: "06037490726", taxCode: "[DA INSERIRE]", address: "[DA INSERIRE]", email: "[DA INSERIRE]", pec: "[DA INSERIRE]", hosting: "Lovable — fornitore contrattuale [DA INSERIRE]", retention: "[DA INSERIRE: tempi approvati dal titolare]" };
 export const salon = {
   phone: "+393296356935",
   phoneLabel: "329 63 56 935",

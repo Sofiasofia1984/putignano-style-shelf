@@ -19,7 +19,7 @@
 - [x] Review SEO readiness and explain domain purchase and publishing.
 - [ ] Connect the existing Google Business Profile — awaiting Google account authorization and published website URL.
 - [x] Explain which legal details the website builder must obtain from the salon owner and who approves the privacy information.
-- [ ] Apply uploaded brief: showcase-only products and shared navigation; direct phone links supersede the former phone dialog.
+- [x] Apply uploaded brief: showcase-only products and shared navigation; direct phone links supersede the former phone dialog.
 - [ ] Update technical SEO, local font, cookie/privacy drafts and authentic review/FAQ section.
 - [ ] Replace product photos and supplied icons — awaiting actual image files.
 - [ ] Complete legal identity and approve policies — awaiting salon owner’s details and review.
@@ -28,3 +28,7 @@
 - [x] Remove look photos 1 and 5 from «Ogni look, una storia»
 - [x] Reorganize site into dedicated pages and shorten the home, with shared navigation on the home and products page.
 - [x] Expand salon and barbershop information on the home and dedicated pages without restoring full home galleries.
+- [x] Select and optimize newly uploaded authentic work photos, avoiding duplicate looks.
+- [x] Fix service photo framing and verify mobile pages and product WhatsApp-only contact.
+- [x] Add supplied business identity and VAT to footer, excluding personal and bank data.
+- [x] Correct the business owner’s name to Marco Campanela as explicitly supplied by the user.

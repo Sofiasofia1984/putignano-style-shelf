@@ -1,3 +1,8 @@
+import halfUp from "@/assets/look-half-up.webp.asset.json";
+import pixie from "@/assets/look-pixie-platinum.webp.asset.json";
+import burgundy from "@/assets/look-bob-burgundy.webp.asset.json";
+import silver from "@/assets/look-bob-silver.webp.asset.json";
+import fire from "@/assets/barber-fire-color.webp.asset.json";
 import straight from "@/assets/look-straight.jpg.asset.json";
 import waves from "@/assets/look-waves.jpg.asset.json";
 import updo from "@/assets/look-updo.jpg.asset.json";
@@ -22,6 +27,10 @@ export type Category = "Colore" | "Tagli" | "Acconciature" | "Barbershop";
 export type Work = { url: string; title: string; detail: string; category: Category };
 
 export const looks: Work[] = [
+  { url: halfUp.url, title: "Intrecci e onde", category: "Acconciature", detail: "Semiraccolto · Lunghezze mosse" },
+  { url: burgundy.url, title: "Bob bordeaux", category: "Colore", detail: "Linea netta · Riflessi viola" },
+  { url: pixie.url, title: "Corto platino", category: "Tagli", detail: "Taglio corto · Styling spettinato" },
+  { url: silver.url, title: "Biondo e argento", category: "Colore", detail: "Bob · Riflessi freddi" },
   { url: color.url, title: "Un colore che ti racconta", category: "Colore", detail: "Riflessi vivaci · Personalità" },
   { url: braids.url, title: "Geometrie intrecciate", category: "Acconciature", detail: "Trecce definite · Intrecci su misura" },
   { url: waves.url, title: "Biondo in movimento", category: "Colore", detail: "Sfumature luminose · Onde morbide" },
@@ -35,6 +44,7 @@ export const looks: Work[] = [
 ];
 
 export const barbershop: Work[] = [
+  { url: fire.url, title: "Colore di carattere", category: "Barbershop", detail: "Giallo e arancio · Dettaglio laterale" },
   { url: barberFade.url, title: "Sfumatura perfetta", category: "Barbershop", detail: "Fade platino · Precisione al millimetro" },
   { url: barberFreestyle.url, title: "Freestyle design", category: "Barbershop", detail: "Rasatura artistica · Linee grafiche" },
   { url: barberStyling.url, title: "Il rituale barbershop", category: "Barbershop", detail: "Il lavoro in salone · Cura dei dettagli" },
@@ -50,5 +60,5 @@ export const services = [
   { id: "taglio-styling", name: "Taglio & Styling", image: straight.url, alt: "Taglio geometrico biondo freddo realizzato da Hairshow a Putignano", text: "Un taglio pensato sulla tua personalità, dal corto deciso al bob fino alle linee geometriche. Lo styling completa il look e lo rende tuo." },
   { id: "colore-balayage", name: "Colore & Balayage", image: waves.url, alt: "Biondo luminoso con sfumature e onde morbide, colore Hairshow", text: "Riflessi caldi, biondi luminosi e sfumature su misura. Scegliamo insieme il colore che ti racconta." },
   { id: "trattamenti", name: "Trattamenti", image: curly.url, alt: "Ricci naturali curati, cliente allo specchio nel salone Hairshow", text: "La cura del capello fa parte di ogni servizio. In salone ti consigliamo il trattamento più adatto ai tuoi capelli." },
-  { id: "acconciature", name: "Acconciature", image: sposa.url, alt: "Acconciatura sposa con intrecci e perle realizzata da Hairshow", text: "Raccolti, intrecci e acconciature sposa per i giorni importanti. Ogni dettaglio fa la differenza." },
+  { id: "acconciature", name: "Acconciature matrimoniali", image: halfUp.url, alt: "Semiraccolto con intrecci e onde realizzato da Hairshow", text: "Acconciature matrimoniali, raccolti e intrecci per la sposa e per le occasioni speciali. Scegliamo insieme la forma e i dettagli." },
 ] as const;
