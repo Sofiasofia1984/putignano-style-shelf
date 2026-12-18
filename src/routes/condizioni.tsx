@@ -20,7 +20,7 @@ export const Route = createFileRoute("/condizioni")({
 function TermsPage() {
   return (
     <>
-      <main id="main-content" className="section container-shell legal-page">
+      <main className="section container-shell legal-page">
         <Link to="/" className="footer-brand">Hairshow.</Link>
         <h1>Condizioni di vendita</h1>
         <h2>Venditore</h2>

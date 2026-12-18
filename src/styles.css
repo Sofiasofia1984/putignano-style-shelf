@@ -1,13 +1,12 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
-@import "@fontsource-variable/manrope/latin.css";
-@import "@fontsource-variable/cormorant-garamond/latin.css";
+@import "@fontsource-variable/manrope";
 @source "../src";
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --font-sans: "Manrope Variable", sans-serif;
-  --font-display: "Cormorant Garamond Variable", Georgia, serif;
+  --font-display: "Manrope Variable", sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
@@ -70,7 +69,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .service-marquee-item { display: flex; align-items: center; gap: 42px; padding-right: 42px; white-space: nowrap; color: var(--muted-foreground); font-size: 11px; text-transform: uppercase; }
 .service-marquee-item > span { color: var(--foreground); font-size: 9px; }
 @keyframes service-scroll { to { transform: translateX(-100%); } }
-.section { padding-block: 60px; }
+.section { padding-block: 88px; }
 .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 35px; }
 .section h2 { font-size: 42px; line-height: 1.2; font-weight: 500; margin: 14px 0 0; }
 .section-heading p { font-size: 13px; color: var(--muted-foreground); line-height: 1.8; max-width: 320px; margin: 0; }
@@ -99,7 +98,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .barberapp-link img { display: block; width: 220px; height: auto; }
 .barberapp-link:hover { border-color: var(--background); }
 .barberapp-link:focus-visible { outline: 2px solid var(--background); outline-offset: 4px; }
-.about-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.about-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; }
 .about-photo { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center; filter: grayscale(1); }
 .about-copy h2 { margin: 22px 0; }
 .about-copy p { font-size: 14px; line-height: 1.9; color: var(--muted-foreground); max-width: 405px; }
@@ -223,7 +222,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
  .hero-footer { font-size: 8px; }
  .service-marquee { padding-block: 20px; }
  .service-marquee-item { gap: 28px; padding-right: 28px; font-size: 9px; }
- .section { padding-block: 32px; }
+ .section { padding-block: 56px; }
  .section-heading { align-items: flex-start; flex-direction: column; gap: 16px; }
  .section h2 { font-size: 32px; }
  .filter-row { gap: 19px; }
@@ -293,153 +292,4 @@ button, a { -webkit-tap-highlight-color: transparent; }
  .home-previews { padding-block: 30px; }
  .page-title { font-size: 36px; }
  .service-row { grid-template-columns: 1fr; gap: 24px; padding-block: 30px; }
-}
-
-/* Hairshow editorial identity: restrained typography and compact rhythm. */
-h1, h2, .footer-brand { font-family: var(--font-display); font-weight: 500; letter-spacing: -.035em; }
-.container-shell { width: min(calc(100% - 80px), 1280px); }
-.site-header { height: 84px; border-bottom: 1px solid var(--border); }
-.brand-image { width: 138px; height: 62px; }
-.nav-links { gap: 28px; font-size: 13px; }
-.nav-links a { padding-block: 14px; }
-.eyebrow { letter-spacing: .14em; font-size: 11px; }
-.hero h1 { font-size: clamp(76px, 9.5vw, 138px); letter-spacing: -.055em; }
-.home-hero { height: 610px; min-height: 0; }
-.hero-photo { width: 75%; filter: grayscale(1); object-position: center 38%; }
-.hero-subtitle { letter-spacing: .08em; font-size: 12px; }
-.hero-description { opacity: 1; line-height: 1.65; }
-.hero-footer { letter-spacing: .08em; }
-.reveal { animation: none; }
-.section h2 { font-size: clamp(38px, 4.1vw, 58px); line-height: 1.02; }
-.section-heading { margin-bottom: 24px; }
-.home-team { padding-block: 46px; background: var(--background); border-bottom: 1px solid var(--border); }
-.home-team-layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; }
-.home-team-layout > img { aspect-ratio: 3 / 4; max-height: 640px; object-fit: contain; object-position: left center; }
-.home-team h2 { font-size: clamp(38px, 4.1vw, 58px); }
-.home-team p, .about-copy p, .service-row p { font-size: 15px; line-height: 1.75; }
-.works-grid { gap: 20px; }
-.work-caption { padding-block: 12px; align-items: flex-start; gap: 8px; }
-.work-caption h3 { font-size: 14px; line-height: 1.4; }
-.work-caption p { font-size: 12px; line-height: 1.5; }
-.work-image img { transition: transform .25s ease; }
-.barbershop-band .work-item:hover { background: transparent; color: var(--background); }
-.barbershop-band .work-caption p { opacity: .8; }
-.home-barber-booking { margin-top: 18px; padding-top: 20px; gap: 16px; }
-.home-barber-booking h3 { margin: 0 0 8px; }
-.home-barber-booking p { margin: 0; opacity: .9; }
-.about-photo { filter: none; object-fit: contain; background: var(--secondary); }
-.contact-layout p { opacity: .9; }
-.home-contact { padding-block: 38px; }
-.home-contact h2 { font-size: 44px; }
-.page-title { font-size: clamp(42px, 5.5vw, 72px); }
-.service-row { gap: 40px; padding-block: 30px; }
-.service-row h2 { font-size: 42px; }
-.service-row img { aspect-ratio: 4 / 5; object-fit: contain; background: var(--secondary); max-height: 520px; }
-.products-cover { padding: 0; height: 420px; min-height: 0; }
-.products-cover-copy h1 { font-size: 72px; margin-block: 16px; }
-.product-image-button img { object-fit: contain; }
-.product-item h3 { font-size: 20px; }
-.product-item > p { font-size: 13px; }
-.product-tags { font-size: 10px; }
-.products-catalog h2 { font-size: 38px; }
-.product-price { margin-block: auto 14px; }
-.product-dialog { max-height: calc(100dvh - 32px); overflow: auto; }
-.service-strip { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; border-bottom: 1px solid var(--border); padding-right: 12px; }
-.service-marquee { border: 0; padding-block: 18px; }
-.service-marquee-item { font-size: 11px; letter-spacing: .06em; gap: 26px; padding-right: 26px; }
-.service-marquee-track { animation-duration: 34s; }
-.service-marquee.is-paused .service-marquee-track { animation-play-state: paused; }
-.media-overlay { margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; color: var(--background); }
-.media-overlay:not([open]) { display: none; }
-.media-overlay::backdrop { background: var(--overlay); }
-.media-overlay figure { margin: 0; text-align: center; }
-.media-prev { position: absolute; left: 12px; top: 50%; }
-.media-next { position: absolute; right: 12px; top: 50%; }
-.media-overlay img { max-width: calc(100vw - 112px); max-height: 78dvh; }
-.site-footer { font-size: 12px; line-height: 1.8; align-items: flex-start; }
-.footer-brand { font-size: 34px; text-decoration: none !important; }
-.site-footer > span { max-width: 650px; }
-.footer-link-button { min-height: 44px; }
-.social-links-compact .social-link { min-height: 44px; }
-:where(a, button, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.skip-link { position: fixed; top: 8px; left: 8px; z-index: 100; transform: translateY(-160%); padding: 12px 20px; background: var(--background); color: var(--foreground); }
-.skip-link:focus { transform: none; }
-.cookie-banner p { margin: 0; line-height: 1.6; }
-.filter-row button { height: 44px; }
-@media (max-width: 900px) {
- .container-shell { width: calc(100% - 40px); }
- .about-layout, .home-team-layout { gap: 28px; }
- .nav-links { gap: 16px; }
- .video-grid { gap: 14px; }
-}
-@media (max-width: 760px) {
- .site-header { height: 68px; }
- .brand-image { width: 114px; height: 54px; }
- .desktop-booking { display: none; }
- .mobile-menu { display: inline-flex; width: 44px; height: 44px; }
- .nav-links { display: none; position: absolute; inset: 68px 0 auto; background: var(--background); z-index: 20; padding: 12px 20px 20px; flex-direction: column; align-items: stretch; border-bottom: 1px solid var(--border); }
- .nav-links.open { display: flex; gap: 0; }
- .nav-links a { min-height: 48px; font-size: 18px; border-bottom: 1px solid var(--border); }
- .home-hero { height: 520px; }
- .hero h1 { font-size: clamp(68px, 18vw, 106px); }
- .hero-photo { width: 100%; object-position: 62% center; }
- .location-line { margin-bottom: 24px; font-size: 10px; }
- .hero-subtitle { font-size: 10px; margin-bottom: 18px; }
- .hero-description { font-size: 14px; margin: 0 0 22px; }
- .hero-actions { gap: 10px; }
- .hero-actions > a { min-height: 44px; }
- .hero .social-links { margin-top: 18px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
- .hero .social-link { padding-inline: 8px; gap: 6px; font-size: 11px; height: 44px; }
- .hero .social-link svg { width: 18px; height: 18px; }
- .hero-footer { bottom: 18px; font-size: 8px; gap: 12px; }
- .hero-footer > span { max-width: 150px; line-height: 1.6; }
- .section { padding-block: 30px; }
- .section-heading { gap: 12px; margin-bottom: 20px; }
- .section h2, .home-team h2 { font-size: 38px; margin-top: 10px; }
- .section-heading p { font-size: 14px; }
- .home-team { padding-block: 26px; }
- .home-team-layout { grid-template-columns: minmax(0,1fr); gap: 20px; }
- .home-team-layout > img { width: 100%; max-height: none; aspect-ratio: 3 / 4; }
- .home-team p, .about-copy p { font-size: 14px; margin-block: 10px; }
- .works-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px 12px; }
- .work-caption h3 { font-size: 13px; }
- .work-caption p { font-size: 11px; }
- .work-caption > svg { display: none; }
- .video-grid { grid-template-columns: minmax(0,1fr); gap: 16px; }
- .film-tile { aspect-ratio: 4 / 5; }
- .film-caption { left: 18px; bottom: 18px; font-size: 14px; }
- .film-toggle { width: 44px; height: 44px; }
- .home-barber-booking { flex-direction: column; align-items: flex-start; }
- .home-barber-booking h3 { font-size: 20px; }
- .barberapp-link { padding: 12px 16px; }
- .about-layout { grid-template-columns: minmax(0,1fr); gap: 20px; }
- .about-photo { aspect-ratio: 4 / 5; }
- .about-copy h2 { margin-block: 12px; }
- .home-contact { padding-block: 30px; }
- .contact-layout { flex-direction: column; align-items: stretch; gap: 20px; }
- .opening-hours-row { grid-template-columns: minmax(0,1fr); gap: 0; margin-bottom: 8px; }
- .opening-hours-row span:last-child { text-align: left; }
- .products-cover { height: 350px; padding: 0; }
- .products-cover-copy h1 { font-size: 48px; }
- .products-cover-copy p { font-size: 14px; }
- .products-catalog { padding-block: 28px 36px; }
- .products-catalog .section-heading { flex-direction: column; align-items: flex-start; }
- .product-grid { gap: 24px 12px; }
- .product-item h3 { font-size: 17px; }
- .product-item > p { min-height: 0; font-size: 13px; line-height: 1.6; }
- .product-actions { flex-wrap: wrap; gap: 8px; }
- .product-actions > a { padding-inline: 12px; }
- .product-dialog { grid-template-columns: minmax(0,1fr); }
- .service-row { grid-template-columns: minmax(0,1fr); gap: 16px; padding-block: 24px; }
- .service-row img { max-height: none; }
- .service-row h2 { font-size: 36px; margin-block: 10px; }
- .service-row p { margin-block: 10px; }
- .site-footer { flex-direction: column; gap: 12px; padding-block: 24px; }
- .site-footer > span { overflow-wrap: anywhere; }
- .cookie-banner { left: 8px; right: 8px; bottom: 8px; gap: 12px; padding: 14px; font-size: 12px; }
- .cookie-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
- .cookie-actions button { min-height: 44px; }
- .salon-map { margin-top: 24px; }
- .media-overlay img { max-width: calc(100vw - 32px); max-height: 70dvh; }
- .media-prev, .media-next { top: auto; bottom: 18px; }
 }

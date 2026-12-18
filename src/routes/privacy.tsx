@@ -18,7 +18,7 @@ export const Route = createFileRoute("/privacy")({
 function PrivacyPage() {
   return (
     <>
-      <main id="main-content" className="section container-shell legal-page">
+      <main className="section container-shell legal-page">
         <Link to="/" className="footer-brand">Hairshow.</Link>
         <h1>Privacy e cookie</h1>
         <h2>Titolare</h2>

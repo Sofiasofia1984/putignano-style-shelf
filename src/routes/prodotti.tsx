@@ -11,7 +11,7 @@ import { salon, whatsappUrl, productWhatsappUrl } from "@/lib/salon";
 import { SiteHeader } from "@/components/site-header";
 import { OpeningHours } from "@/components/opening-hours";
 import lineup from "@/assets/product-linea1.webp.asset.json";
-import team from "@/assets/team-editorial.webp.asset.json";
+import team from "@/assets/team.jpg.asset.json";
 
 export const Route = createFileRoute("/prodotti")({
   head: () => ({ meta: [
@@ -20,8 +20,6 @@ export const Route = createFileRoute("/prodotti")({
     { property: "og:title", content: "Prodotti Hairshow — Ritiro in salone" },
     { property: "og:description", content: "La cura dei tuoi capelli continua a casa. Scopri i prodotti del salone Hairshow a Putignano." },
     { property: "og:type", content: "website" },
-    { property: "og:image", content: "https://putignano-style-shelf.lovable.app/hairshow-products-social.jpg" },
-    { name: "twitter:image", content: "https://putignano-style-shelf.lovable.app/hairshow-products-social.jpg" },
     { name: "twitter:card", content: "summary_large_image" },
     { property: "og:url", content: "https://putignano-style-shelf.lovable.app/prodotti" },
   ],
@@ -38,19 +36,19 @@ function Products() {
   const message = `Ciao Hairshow! Vorrei prenotare per il ritiro in salone:\n${chosen.map(p => `• ${quantities[p.id]} × ${p.name}`).join("\n")}\n\nRitiro in Via Noci 113, Putignano. Potete confermare prezzi e disponibilità? Grazie!`;
   return <>
     <SiteHeader />
-    <main id="main-content">
+    <main>
       <section className="products-intro products-cover">
         <img src={lineup.url} alt="La linea Hair Show Professional: pomate, cere e polvere per lo styling" fetchPriority="high" />
         <div className="container-shell products-cover-copy"><span className="eyebrow">Hair Show Professional</span>
         <h1>Prodotti Hairshow.</h1>
-        <p>Pomate, cere e polvere volumizzante. Chiedi un consiglio al salone.</p>
+        <p>Pomate, wax e polveri per il tuo stile. Anche a casa.</p>
         <div className="pickup-label"><ShoppingBag size={15} /> Solo ritiro in salone · Putignano</div></div>
       </section>
-      <section id="personale" className="section about-band"><div className="container-shell about-layout"><img src={team.url} alt="Il team Hairshow insieme in salone" className="about-photo" loading="lazy" /><div className="about-copy"><span className="eyebrow">Piacere, Hairshow</span><h2>Il team Hairshow.</h2><p>In salone ti aiutiamo a scegliere tra pomate, cere e polvere volumizzante, in base al risultato che cerchi.</p><p>Ti mostriamo come applicarle. Puoi chiedere informazioni su WhatsApp e ritirare i prodotti in Via Noci 113.</p><p className="signature">IL TEAM HAIRSHOW — PUTIGNANO</p><p>{salon.address}<br /><a href={`mailto:${salon.email}`}>{salon.email}</a></p><OpeningHours /><Button asChild variant="link" className="p-0 mt-4"><a href={salon.mapsUrl} target="_blank" rel="noopener noreferrer"><MapPin /> Trova il salone <ArrowUpRight /></a></Button></div></div></section>
+      <section id="personale" className="section about-band"><div className="container-shell about-layout"><img src={team.url} alt="Il team Hairshow insieme in salone" className="about-photo" loading="lazy" /><div className="about-copy"><span className="eyebrow">Piacere, Hairshow</span><h2>Le mani, la passione.<br />Il tuo prossimo look.</h2><p>Ci piace ascoltarti, conoscere il tuo stile e dare forma a ciò che ti fa stare bene. Dal taglio al colore, ogni dettaglio è un modo per esprimere chi sei.</p><p>Ti aspettiamo da Hairshow per scegliere insieme la cura più adatta a te.</p><p className="signature">IL TEAM HAIRSHOW — PUTIGNANO</p><p>{salon.address}<br /><a href={`mailto:${salon.email}`}>{salon.email}</a></p><OpeningHours /><Button asChild variant="link" className="p-0 mt-4"><a href={salon.mapsUrl} target="_blank" rel="noopener noreferrer"><MapPin /> Trova il salone <ArrowUpRight /></a></Button></div></div></section>
       <section className="products-catalog container-shell" aria-label="Catalogo prodotti">
         <div className="section-heading"><h2>I nostri prodotti</h2><span className="eyebrow">Nessuna spedizione</span></div>
         <div className="product-grid">{products.map(product => <article className="product-item" key={product.id}>
-          <Button variant="ghost" className="product-image-button" aria-label={`Dettagli ${product.name}`} onClick={() => { setSelected(product); setImageIndex(0); }}><img src={product.images[0]} alt={`${product.name} Hair Show Professional`} loading="lazy" /></Button>
+          <Button variant="ghost" className="product-image-button" aria-label={`Dettagli ${product.name}`} onClick={() => { setSelected(product); setImageIndex(0); }}><img src={product.images[0]} alt={`${product.name} Hair Show Professional`} loading="lazy" /><ArrowUpRight /></Button>
           <div className="product-tags">{product.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
           <h3>{product.name}</h3><p>{product.description}</p><span className="product-price">Prezzo in salone</span>
           {(quantities[product.id] ?? 0) > 0 ? <div className="quantity-control" aria-label={`Quantità ${product.name}`}><Button variant="outline" size="icon" aria-label={`Riduci ${product.name}`} onClick={() => changeQuantity(product.id, -1)}><Minus /></Button><output aria-live="polite">{quantities[product.id]}</output><Button variant="outline" size="icon" disabled={(quantities[product.id] ?? 0) >= 99} aria-label={`Aumenta ${product.name}`} onClick={() => changeQuantity(product.id, 1)}><Plus /></Button></div> : <div className="product-actions"><Button asChild variant="editorial"><a href={productWhatsappUrl(product.name)} target="_blank" rel="noopener noreferrer"><MessageCircle size={16} /> WhatsApp</a></Button><Button variant="outline" size="icon" aria-label={`Aggiungi ${product.name} alla selezione`} onClick={() => changeQuantity(product.id, 1)}><Plus /></Button></div>}

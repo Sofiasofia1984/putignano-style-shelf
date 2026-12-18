@@ -22,9 +22,7 @@ type HeadInput = { path: string; title: string; description: string; image: stri
 /** Builds unique per-page head tags: title, description, canonical, Open Graph, breadcrumb JSON-LD. */
 export function pageHead({ path, title, description, image, crumb, schemas = [] }: HeadInput) {
   const url = `${siteUrl}${path}`;
-  const shareName = path === "/servizi" ? "services" : path === "/lavori" ? "works" : path === "/salone" ? "team" : "";
-  const shareImage = image ? `${siteUrl}/hairshow${shareName ? `-${shareName}` : ""}-social.jpg` : "";
-  const imageMeta = shareImage ? [{ property: "og:image", content: shareImage }, { name: "twitter:image", content: shareImage }, { property: "og:image:width", content: "1200" }, { property: "og:image:height", content: "630" }, { property: "og:image:alt", content: "Un look realizzato da Hairshow Parrucchieri a Putignano" }] : [];
+  const imageMeta = image.startsWith("https://") ? [{ property: "og:image", content: image }, { name: "twitter:image", content: image }] : [];
   const all = [...schemas];
   if (crumb) all.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` }, { "@type": "ListItem", position: 2, name: crumb, item: url }] });
   return {
