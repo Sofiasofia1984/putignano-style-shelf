@@ -10,7 +10,6 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import { CookieBanner } from "../components/cookie-banner";
-import { PhoneProvider } from "../components/phone-contact";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { NotFoundPage } from "@/components/not-found-page";
@@ -106,9 +105,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <PhoneProvider>
-        <Outlet />
-      </PhoneProvider>
+      <Outlet />
       <CookieBanner />
     </QueryClientProvider>
   );
