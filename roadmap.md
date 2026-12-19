@@ -32,3 +32,5 @@
 - [x] Fix service photo framing and verify mobile pages and product WhatsApp-only contact.
 - [x] Add supplied business identity and VAT to footer, excluding personal and bank data.
 - [x] Correct the business owner’s name to Marco Campanela as explicitly supplied by the user.
+- [ ] Refresh Taglio & Styling and Trattamenti photos, restore the earlier wedding photo with clear framing, and add the uploaded cut to Lavori.
+- [ ] Replace the home opening photo with supplied silent footage, removing the closing text and checking desktop/mobile playback.
